@@ -44,7 +44,7 @@ Grab **`BahaGoat-Archieve-Beta-v1.0.0-Release.zip`** from the [Releases](../../r
 1. Download and extract **`BahaGoat-Archieve-Beta-v1.0.0-Release.zip`** into your `Downloads` folder.
 2. Open **Quetta** → **Extensions**.
 3. Turn on **Developer mode**.
-4. Tap **Load unpacked** and select the extracted **`BahaGoat-Archieve-Beta-v1.0.0-Release`** folder.
+4. Tap **Load unpacked** and select tge **`BahaGoat-Archieve-Beta-v1.0.0-Release.zip`**
 5. Visit Chess.com and open the extension.
 
 ### PC (Windows / Linux) & Apple Mac (macOS)
